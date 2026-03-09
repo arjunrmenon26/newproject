@@ -1,14 +1,14 @@
 body {
     font-family: Arial;
     margin: 0;
-    background-color: #f4f4f4;
+    background-color: red;
 }
 
 header {
-    background-color: #333;
-    color: white;
+    background-color: blue;
+    color: black;
     text-align: center;
-    padding: 20px;
+    padding: 200px;
 }
 
 nav {
@@ -47,7 +47,7 @@ nav ul li a {
     background: white;
     padding: 20px;
     width: 200px;
-    border: 1px solid #ddd;
+    border: 5psolid #ddd;
 }
 
 footer {
